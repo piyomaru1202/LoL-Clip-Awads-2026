@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LoL Clip Awards 2026</title>
+</head>
+
+<body>
+
+
+  <!DOCTYPE html>
+  <html lang="ja">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOL CLIP AWARDS 2026</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+
+    <!-- ヘッダー -->
+    <header class="hero">
+      <p class="hero-subtitle">THE BEST MOMENTS OF THE YEAR</p>
+      <h1>LOL CLIP AWARDS <span>2026</span></h1>
+      <p>あなたの心に残る、最高のクリップを。</p>
+    </header>
+
+    <!-- 大会説明 -->
+    <main>
+
+      <section class="intro">
+        <h2>ABOUT THE EVENT</h2>
+
+        <p>LoL Clip Awardsへようこそ。</p>
+
+        <p>
+          この大会は、「スーパープレイ部門」と「面白クリップ部門」の
+          二つのクリップをZEN大生LoLプレイヤーから募り、
+          今年一番のクリップを決定するものです。
+        </p>
+
+        <div class="schedule">
+          <p><strong>大会期間：</strong>2026/12/1 ～ 2027/1/10</p>
+          <p><strong>作品募集期間：</strong>2026/12/1 ～ 2026/12/24</p>
+          <p><strong>投票期間：</strong>2026/12/25 ～ 2027/1/5</p>
+          <p><strong>結果発表：</strong>2027/1/7 ～ 2027/1/10の間を予定</p>
+        </div>
+
+        <p>
+          各部門ごとに、最も多く得票した作品に「優秀賞」、
+          投票数・部門・人数に縛られず主催が気に入った作品に
+          「ピヨまる賞」が授与されます。
+        </p>
+
+        <p>
+          「優秀賞」受賞者には1350RP以下、
+          「ピヨまる賞」受賞者には1850RP以下のスキンを贈呈致します。
+        </p>
+      </section>
+
+      <!-- 大会ルール -->
+      <section class="rules">
+        <h2>RULES</h2>
+        <ul>
+          <li>応募作品への投票は、各部門1人1票まで。自分への投票は禁止。</li>
+          <li>作品の作者を予想する行為は禁止。</li>
+          <li>暴言、罵倒、挑発など、作品や作者を貶める発言は禁止。</li>
+          <li>とにかく楽しむこと!!</li>
+        </ul>
+      </section>
+
+      <!-- クリップ視聴エリア -->
+      <section class="gallery" id="display-Area">
+
+        <div class="section-heading">
+          <p class="hero-subtitle">NOMINATED CLIPS</p>
+          <h2>CLIP GALLERY</h2>
+          <p>今年の名場面をチェックしよう。</p>
+        </div>
+
+        <!-- 部門切り替え -->
+        <div class="category-tabs">
+          <button class="tab active" data-category="all">ALL CLIPS</button>
+          <button class="tab" data-category="superplay">SUPER PLAY</button>
+          <button class="tab" data-category="funny">FUNNY CLIP</button>
+        </div>
+
+        <!-- メインプレーヤー -->
+        <div class="player-area">
+          <div class="player-frame" id="player">
+            <div class="player-placeholder">
+              <span>★</span>
+              <p>クリップを選択してください</p>
+            </div>
+          </div>
+
+          <div class="player-info">
+            <div>
+              <p class="player-label">NOW PLAYING</p>
+              <h3 id="current-title">NO CLIP SELECTED</h3>
+            </div>
+            <p id="current-category">---</p>
+          </div>
+        </div>
+
+        <!-- 再生操作 -->
+        <div class="play-controls">
+          <button id="random-button" class="gold-button">
+            <span>⤨</span> ランダム再生
+          </button>
+
+          <button id="next-button" class="dark-button">
+            次のクリップ →
+          </button>
+        </div>
+
+        <!-- クリップ一覧 -->
+        <div class="clip-list-heading">
+          <h3>CLIP LIST</h3>
+          <p id="clip-count">0 CLIPS</p>
+        </div>
+
+        <div id="clip-list" class="clip-grid"></div>
+
+        <!-- 投票 -->
+        <div class="voting">
+          <p class="hero-subtitle">CAST YOUR VOTE</p>
+          <h2>VOTE NOW</h2>
+          <p>お気に入りのクリップに投票しよう！</p>
+
+          <div class="vote-buttons">
+            <a href="ここにスーパープレイ部門のフォームURL" target="_blank" rel="noopener noreferrer" class="gold-button">
+              SUPER PLAY 投票
+            </a>
+
+            <a href="ここに面白クリップ部門のフォームURL" target="_blank" rel="noopener noreferrer" class="gold-button">
+              FUNNY CLIP 投票
+            </a>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+    <footer>
+      <p>LOL CLIP AWARDS 2026</p>
+      <p>Enjoy the game. Celebrate the moments.</p>
+    </footer>
+
+    <button id="sequence-button" class="gold-button">
+      ▶ 連続再生スタート
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+
+  </html>
+
+
+</body>
+
+</html>
