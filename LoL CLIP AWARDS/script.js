@@ -30,10 +30,60 @@ const clips = [
     videoId: "1D8Wmbzo9BTlMMoQ1XK8RmCWG3EY7ypg6"
   },
   {
+    id: "S-06",
+    category: "superplay",
+    videoId: "1cep57MOZPlkUOI1NS1h-KOa5jh5DSnG1"
+  },
+  {
+    id: "S-07",
+    category: "superplay",
+    videoId: "1CmDsX8gaq3v1PR_oRoqPdnlJypd-EwNi"
+  },
+  {
+    id: "S-08",
+    category: "superplay",
+    videoId: "1CJWvb4XQ7FwUc8vU5feSRUaUXLFeC4Eh"
+  },
+  {
+    id: "S-09",
+    category: "superplay",
+    videoId: "1F6w-87dll_mxQX__h0CcWVtka8z8Isn0"
+  },
+  {
     id: "F-01",
     category: "funny",
     videoId: "130MwkFH1_lbPwF7x72K7Yo4iOpDNUnAz"
   },
+  {
+    id: "F-02",
+    category: "funny",
+    videoId: "1jyJtC-JjH3HYoRtXhysWCGA3IyPzRqWp"
+  },
+  {
+    id: "F-03",
+    category: "funny",
+    videoId: "1wjOfoG3UzdOYRyEe5prU0US1vzCTaY0F"
+  },
+  {
+    id: "F-04",
+    category: "funny",
+    videoId: "1XksVc9q66BhMirhSeqNeutzB4T_xpatB"
+  },
+  {
+    id: "F-05",
+    category: "funny",
+    videoId: "1Wz27n0UMtHs7mF9_X_MKDdCIUOLAh44k"
+  },
+  {
+    id: "F-06",
+    category: "funny",
+    videoId: "1w4170_NtaZ0FtDw9zUL9KW-kAuadAYTd"
+  },
+  {
+    id: "F-07",
+    category: "funny",
+    videoId: "1aCJ-cxLt1dIucDxkBa9sIVqA4Ghzb0fm"
+  }
 ];
 
 // ==================================
