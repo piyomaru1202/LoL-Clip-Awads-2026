@@ -328,8 +328,3 @@ nextButton.addEventListener("click", () => {
 
 displayClips();
 
-const sequenceButton = document.getElementById("sequence-button");
-
-sequenceButton.addEventListener("click", () => {
-  startSequence();
-});
